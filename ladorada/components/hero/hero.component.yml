@@ -1,0 +1,40 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/11.x/core/assets/schemas/v1/sdc-component.schema.json
+machineName: hero
+name: Hero Parallax
+description: A stunning hero section with blurred background, centered card, and navigation links.
+status: experimental
+group: Sabor Hogareno Components
+props:
+  type: object
+  properties:
+    parallaxText:
+      type: string
+      title: Parallax Title Text
+      default: "La Dorada"
+    link1Text:
+      type: string
+      title: Category Link 1 Text
+      default: "Entradas"
+    link2Text:
+      type: string
+      title: Category Link 2 Text
+      default: "Pastas"
+    link3Text:
+      type: string
+      title: Category Link 3 Text
+      default: "Carnes"
+    link4Text:
+      type: string
+      title: Category Link 4 Text
+      default: "Pescados"
+    link5Text:
+      type: string
+      title: Category Link 5 Text
+      default: "Especialidades"
+slots:
+  backgroundMedia:
+    title: Background Media (Blurred)
+    description: Drop an image here for the blurred background.
+  cardMedia:
+    title: Card Media (Sharp)
+    description: Drop an image here for the central sharp card.

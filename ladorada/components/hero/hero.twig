@@ -1,0 +1,78 @@
+<!-- ANTIGRAVITY HERO DEBUG -->
+<section id="inicio" class="hero-section relative flex flex-col items-center justify-center overflow-hidden py-12 md:py-24 min-h-[700px] md:min-h-[900px]" style="background-color: #0A0501 !important;">
+
+  {# 1. Base Layer: Blurred Background #}
+  <div class="absolute inset-0 z-0">
+    <div class="absolute inset-0 w-full h-full [&_img]:w-full [&_img]:h-full [&_img]:object-cover blur-[50px] opacity-60 scale-110 pointer-events-none">
+      {% block background_media %}
+        <img src="/themes/custom/ladorada/images/demo/hero.png" alt="" />
+      {% endblock %}
+    </div>
+    {# Darkening overlay for better contrast #}
+    <div class="absolute inset-0 bg-black/50 pointer-events-none"></div>
+  </div>
+
+  {# 2. Foreground Content #}
+  <div class="relative z-10 container mx-auto px-6 flex flex-col items-center">
+    
+    {# Central Image Card #}
+    <div class="relative w-full max-w-5xl aspect-[16/10] rounded-[40px] overflow-hidden shadow-2xl border border-white/10 group">
+      
+      {# Slot for Sharp Card Image #}
+      <div class="absolute inset-0 w-full h-full [&_img]:w-full [&_img]:h-full [&_img]:object-cover group-hover:scale-105 transition-transform duration-1000">
+        {% block card_media %}
+          <img src="/themes/custom/ladorada/images/demo/hero.png" alt="{{ parallaxText|default('La Dorada'|t) }}" />
+        {% endblock %}
+      </div>
+      
+      {# Subtle Overlay for text legibility #}
+      <div class="absolute inset-0 bg-black/20 pointer-events-none"></div>
+      
+      {# Centered Text Overlay - Large Italic Serif #}
+      <div class="absolute inset-0 flex items-center justify-center pointer-events-none p-4 z-20">
+        <h1 class="font-serif text-6xl md:text-8xl lg:text-[10rem] text-[#FAF8F5] font-light tracking-tight drop-shadow-[0_20px_60px_rgba(0,0,0,1)] italic text-center">
+          {{ parallaxText|default('La Dorada'|t) }}
+        </h1>
+      </div>
+    </div>
+
+    {# 3. Categories Navigation - Positioned below the card #}
+    <nav class="mt-12 md:mt-20 flex flex-wrap items-center justify-center gap-4 md:gap-8 text-[#FAF8F5] font-serif text-base md:text-xl tracking-widest uppercase">
+        {% if link1Text %}
+          <span class="hover:text-gold cursor-pointer transition-colors px-2">{{ link1Text|t }}</span>
+        {% endif %}
+        
+        {% if link1Text and link2Text %}
+          <span class="w-1.5 h-1.5 bg-[#E8972C] rounded-full"></span>
+        {% endif %}
+        
+        {% if link2Text %}
+          <span class="hover:text-gold cursor-pointer transition-colors px-2">{{ link2Text|t }}</span>
+        {% endif %}
+
+        {% if link2Text and link3Text %}
+          <span class="w-1.5 h-1.5 bg-[#E8972C] rounded-full"></span>
+        {% endif %}
+
+        {% if link3Text %}
+          <span class="hover:text-gold cursor-pointer transition-colors px-2">{{ link3Text|t }}</span>
+        {% endif %}
+
+        {% if link3Text and link4Text %}
+          <span class="w-1.5 h-1.5 bg-[#E8972C] rounded-full"></span>
+        {% endif %}
+
+        {% if link4Text %}
+          <span class="hover:text-gold cursor-pointer transition-colors px-2">{{ link4Text|t }}</span>
+        {% endif %}
+
+        {% if link4Text and link5Text %}
+          <span class="w-1.5 h-1.5 bg-[#E8972C] rounded-full"></span>
+        {% endif %}
+
+        {% if link5Text %}
+          <span class="hover:text-gold cursor-pointer transition-colors px-2">{{ link5Text|t }}</span>
+        {% endif %}
+    </nav>
+  </div>
+</section>

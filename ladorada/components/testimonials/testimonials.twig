@@ -1,0 +1,47 @@
+<section id="opiniones" class="py-12 bg-[hsl(40_40%_95%)]">
+  <div class="container mx-auto px-6">
+    {# Header #}
+    <div class="text-center mb-16">
+      <p class="text-[hsl(35_85%_45%)] uppercase tracking-[0.2em] text-sm mb-4">
+        {{ subtitle|default('Experiencias reales'|t) }}
+      </p>
+      <h2 class="font-serif text-3xl md:text-5xl text-[hsl(25_30%_12%)] mb-6">
+        {{ title|default('Lo que dicen nuestros clientes'|t) }}
+      </h2>
+      <div class="w-20 h-1 bg-[hsl(35_85%_45%)] mx-auto"></div>
+    </div>
+
+    {# Testimonials Grid Drop Zone #}
+    <div class="grid md:grid-cols-3 gap-8">
+      {% block reviews %}
+        <div class="text-slate-400 border-2 border-dashed border-slate-300 rounded p-8 flex items-center justify-center col-span-1 md:col-span-3">
+          {{ 'Drop Review Components Here'|t }}
+        </div>
+      {% endblock %}
+    </div>
+
+    {# Overall Rating #}
+    <div class="text-center mt-16 p-8 bg-[hsl(40_33%_97%)] rounded-lg max-w-xl mx-auto">
+      <div class="flex justify-center gap-1 mb-4">
+        {% for i in 1..5 %}
+          <svg class="w-8 h-8 fill-[hsl(35_85%_45%)] text-[hsl(35_85%_45%)]" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+        {% endfor %}
+      </div>
+      <p class="font-serif text-2xl text-[hsl(25_30%_12%)] mb-2">
+        {{ ratingText|default('4.9 de 5 estrellas'|t) }}
+      </p>
+      <p class="text-[hsl(25_15%_45%)]">
+        {{ ratingSubtext|default('Basado en más de 500 reseñas verificadas'|t) }}
+      </p>
+    </div>
+
+    {# CTA Button #}
+    {% if button_url and button_text %}
+    <div class="text-center mt-10">
+      <a href="{{ buttonUrl }}" class="inline-flex items-center justify-center rounded-md text-lg font-medium ring-offset-background disabled:pointer-events-none disabled:opacity-50 h-11 px-8 py-3 border border-[hsl(35_85%_45%)] text-[hsl(35_85%_45%)] hover:bg-[hsl(35_85%_45%)] hover:text-[hsl(40_33%_97%)] transition-colors">
+        {{ buttonText }}
+      </a>
+    </div>
+    {% endif %}
+  </div>
+</section>

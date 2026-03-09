@@ -1,0 +1,21 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/11.x/core/assets/schemas/v1/sdc-component.schema.json
+machineName: featured-dishes
+name: Featured Dishes
+description: A section to showcase highlighted menu items via Dish Card slots.
+status: experimental
+group: Sabor Hogareno Components
+props:
+  type: object
+  properties:
+    subtitle:
+      type: string
+      title: Subtitle
+      default: "Del chef a tu mesa"
+    title:
+      type: string
+      title: Title
+      default: "Platos Destacados"
+slots:
+  dishes:
+    title: Dishes
+    description: Drop multiple Dish Cards here to build the grid.

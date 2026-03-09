@@ -1,0 +1,45 @@
+{# 
+/**
+ * @file
+ * Standalone Category Navigation component.
+ */
+#}
+<div class="w-full py-16 bg-white relative z-20">
+  <nav class="container mx-auto px-6 max-w-5xl flex flex-wrap items-center justify-center gap-8 md:gap-12 text-[#120A05] font-serif text-base md:text-xl tracking-widest uppercase">
+    {% if link1Text %}
+      <span class="hover:text-gold cursor-pointer transition-colors px-2">{{ link1Text }}</span>
+    {% endif %}
+    
+    {% if link1Text and link2Text %}
+      <span class="w-1.5 h-1.5 bg-black/20 rounded-full hidden md:block"></span>
+    {% endif %}
+    
+    {% if link2Text %}
+      <span class="hover:text-gold cursor-pointer transition-colors px-2">{{ link2Text }}</span>
+    {% endif %}
+
+    {% if link2Text and link3Text %}
+      <span class="w-1.5 h-1.5 bg-black/20 rounded-full hidden md:block"></span>
+    {% endif %}
+
+    {% if link3Text %}
+      <span class="hover:text-gold cursor-pointer transition-colors px-2">{{ link3Text }}</span>
+    {% endif %}
+
+    {% if link3Text and link4Text %}
+      <span class="w-1.5 h-1.5 bg-black/20 rounded-full hidden md:block"></span>
+    {% endif %}
+
+    {% if link4Text %}
+      <span class="hover:text-gold cursor-pointer transition-colors px-2">{{ link4Text }}</span>
+    {% endif %}
+
+    {% if link4Text and link5Text %}
+      <span class="w-1.5 h-1.5 bg-black/20 rounded-full hidden md:block"></span>
+    {% endif %}
+
+    {% if link5Text %}
+      <span class="hover:text-gold cursor-pointer transition-colors px-2">{{ link5Text }}</span>
+    {% endif %}
+  </nav>
+</div>

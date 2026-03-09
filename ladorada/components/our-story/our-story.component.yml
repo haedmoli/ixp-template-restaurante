@@ -1,0 +1,53 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/11.x/core/assets/schemas/v1/sdc-component.schema.json
+machineName: our-story
+name: Our Story
+description: Section containing the restaurant history, stats, and a decorative element.
+status: experimental
+group: Sabor Hogareno Components
+props:
+  type: object
+  properties:
+    subtitle:
+      type: string
+      title: Subtitle
+      default: "Desde 1985"
+    title:
+      type: string
+      title: Title
+      default: "Nuestra Historia"
+    buttonText:
+      type: string
+      title: Button Text
+      default: "Conoce nuestra historia"
+    buttonUrl:
+      type: string
+      title: Button URL
+      default: "/nuestra-historia"
+    stat1Number:
+      type: string
+      title: Stat 1 Number
+      default: "40+"
+    stat1Text:
+      type: string
+      title: Stat 1 Text
+      default: "Años de tradición"
+    stat2Number:
+      type: string
+      title: Stat 2 Number
+      default: "15K"
+    stat2Text:
+      type: string
+      title: Stat 2 Text
+      default: "Clientes felices"
+    stat3Number:
+      type: string
+      title: Stat 3 Number
+      default: "50+"
+    stat3Text:
+      type: string
+      title: Stat 3 Text
+      default: "Platos únicos"
+slots:
+  description:
+    title: Description (Paragraphs)
+    description: Drop formatted text or paragraphs here.

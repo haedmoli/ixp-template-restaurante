@@ -1,15 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+@import "tailwindcss";
+@source "../components/**/*.twig";
+
 /* ============================================================
-   La Dorada - Variables Globales & Reset
+    La Dorada - Variables Globales & Reset
    ============================================================ */
 :root {
     /* Brand Colors */
-    --color-gold: #c9882a;
-    --color-gold-hover: #da9535;
-    --color-brown-dark: #1f1208;
-    --color-brown: #3e2723;
-    --color-black: #0a0501;
-    --color-white: #faf8f5;
-    --color-text-muted: #b8a898;
+    --color-gold: #E8972C;
+    --color-gold-hover: #d28624;
+    --color-brown-dark: #120A05;
+    --color-brown: #24180F;
+    --color-black: #0A0501;
+    --color-white: #FAF8F5;
+    --color-cream: #F9F6F2;
+    --color-text-muted: #6B5B4C;
 
     /* Typography */
     --font-display: 'Playfair Display', serif;
@@ -32,41 +37,84 @@
    SUPER AGGRESSIVE STICKY FOOTER & RESET
    Ensures all Drupal/Canvas wrappers expand to push the footer down.
 */
+@theme {
+    --color-gold: #E8972C;
+    --color-gold-hover: #d28624;
+    --color-cream: #F9F6F2;
+    --color-espresso: #120A05;
+    --color-background: #F9F6F2;
+    --color-foreground: #120A05;
+
+    --font-serif: "Playfair Display", serif;
+    --font-sans: "Inter", sans-serif;
+
+    --animate-fade-in: fade-in 0.6s ease-out forwards;
+    --animate-fade-in-up: fade-in-up 0.8s ease-out forwards;
+    --animate-scale-in: scale-in 0.5s ease-out forwards;
+}
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fade-in-up {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes scale-in {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
 html,
 body {
-    height: 100% !important;
     min-height: 100vh !important;
     margin: 0 !important;
     padding: 0 !important;
-    overflow-x: hidden;
 }
 
 body {
     font-family: var(--font-body);
-    color: var(--color-white);
-    background-color: var(--color-black);
+    color: var(--color-brown-dark);
+    background-color: var(--color-white);
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
-    display: flex !important;
-    flex-direction: column !important;
+    display: flex;
+    flex-direction: column;
 }
 
-/* Force ALL intermediate containers to be flex-grow containers, EXCEPT header/footer inners */
+/* Force specific intermediate containers to stretch for the sticky footer */
 .dialog-off-canvas-main-canvas,
-.layout-container-wrapper,
 main,
 .main-content,
-.layout-content,
-.region,
-.region-content,
-.canvas-layout-section,
-.canvas-page-wrapper {
-    display: flex !important;
-    flex-direction: column !important;
-    flex: 1 0 auto !important;
-    width: 100% !important;
-    margin: 0 !important;
-    padding: 0 !important;
+.layout-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 auto;
+    width: 100%;
 }
 
 /* Specific reset for .layout-container to allow it to be a row if needed (like in header) */
@@ -102,4 +150,52 @@ a {
 
 a:hover {
     color: var(--color-gold-hover);
+}
+
+/* ============================================================
+    HERO REDESIGN - AGGRESSIVE OVERRIDES
+   ============================================================ */
+#inicio {
+    background-color: #0A0501 !important;
+    background-image: none !important;
+    position: relative;
+    overflow: hidden;
+    min-height: 800px;
+}
+
+#inicio::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url('../images/demo/hero.png');
+    background-size: cover;
+    background-position: center;
+    filter: blur(50px);
+    opacity: 0.6;
+    z-index: 0;
+    transform: scale(1.1);
+}
+
+#inicio::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+#inicio .container {
+    position: relative;
+    z-index: 10;
+}
+
+#inicio h1 {
+    color: #FAF8F5 !important;
+    text-shadow: 0 20px 60px rgba(0, 0, 0, 1) !important;
+    font-style: italic !important;
+    z-index: 20;
+}
+
+#inicio .rounded-full {
+    background-color: #E8972C !important;
 }

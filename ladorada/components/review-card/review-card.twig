@@ -1,0 +1,30 @@
+<div class="bg-[hsl(40_33%_97%)] p-8 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+  {# Stars #}
+  <div class="flex gap-1 mb-4">
+    {% for i in 1..rating|default(5) %}
+      <svg class="w-5 h-5 fill-[hsl(35_85%_45%)] text-[hsl(35_85%_45%)]" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+    {% endfor %}
+  </div>
+
+  {# Quote #}
+  <p class="text-[hsl(25_15%_45%)] leading-relaxed mb-6 italic">
+    "{{ content|default('Reseña del cliente'|t) }}"
+  </p>
+
+  {# Author #}
+  <div class="flex items-center gap-4">
+    <div class="w-12 h-12 rounded-full bg-[hsl(35_85%_45%)]/10 flex items-center justify-center">
+      <span class="font-serif text-lg text-[hsl(35_85%_45%)] font-bold">
+        {{ initial|default('C'|t) }}
+      </span>
+    </div>
+    <div>
+      <p class="font-medium text-[hsl(25_30%_12%)]">
+        {{ authorName|default('Cliente'|t) }}
+      </p>
+      <p class="text-sm text-[hsl(25_15%_45%)]">
+        {{ authorRole|default('Visitante'|t) }}
+      </p>
+    </div>
+  </div>
+</div>

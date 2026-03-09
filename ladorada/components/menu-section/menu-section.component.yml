@@ -1,0 +1,34 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/11.x/core/assets/schemas/v1/sdc-component.schema.json
+machineName: menu-section
+name: Menu Section
+description: A section to display menu categories and dishes.
+status: experimental
+group: Sabor Hogareno Components
+props:
+  type: object
+  properties:
+    subtitle:
+      type: string
+      title: Subtitle
+      default: "Nuestra carta"
+    title:
+      type: string
+      title: Title
+      default: "Menú Completo"
+    categories:
+      type: string
+      title: Categories (Comma separated)
+      description: E.g., "Entradas, Pastas, Carnes, Pescados"
+      default: "Entradas, Pastas, Carnes, Pescados, Especialidades"
+    buttonText:
+      type: string
+      title: Button Text
+      default: "Ver más platos"
+    buttonUrl:
+      type: string
+      title: Button URL
+      default: "/menu"
+slots:
+  dishes:
+    title: Dishes
+    description: Drop multiple Dish Cards here.

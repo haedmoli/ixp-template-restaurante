@@ -1,0 +1,23 @@
+<section id="platos" class="py-24 bg-white">
+  <div class="container mx-auto px-6 max-w-7xl">
+    {# Header #}
+    <div class="text-center mb-16">
+      <p class="text-gold uppercase tracking-[0.3em] text-xs font-semibold mb-4">
+        {{ subtitle|default('DEL CHEF A TU MESA'|t) }}
+      </p>
+      <h2 class="font-serif text-4xl md:text-5xl text-espresso mb-8 leading-tight">
+        {{ title|default('Platos Destacados'|t) }}
+      </h2>
+      <div class="w-16 h-1 bg-gold mx-auto"></div>
+    </div>
+
+    {# Dishes Grid Drop Zone #}
+    <div class="grid md:grid-cols-3 gap-10">
+      {% block dishes %}
+        <div class="text-espresso/20 border-2 border-dashed border-espresso/10 rounded-2xl p-20 flex items-center justify-center col-span-full">
+          {{ 'Drop Dish Card Components Here'|t }}
+        </div>
+      {% endblock %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,26 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/11.x/core/assets/schemas/v1/sdc-component.schema.json
+machineName: image-card
+name: Image Card
+description: A gallery image card with an overlay title and description.
+status: experimental
+group: Sabor Hogareno Components
+props:
+  type: object
+  properties:
+    title:
+      type: string
+      title: Title
+      default: "Nombre del espacio"
+    tagline:
+      type: string
+      title: Tagline
+      default: "Breve descripción"
+    aspectRatio:
+      type: string
+      title: Aspect Ratio
+      description: Use standard Tailwind classes like 'aspect-video' or 'aspect-square'
+      default: "aspect-video"
+slots:
+  image:
+    title: Image
+    description: Drop the image here.

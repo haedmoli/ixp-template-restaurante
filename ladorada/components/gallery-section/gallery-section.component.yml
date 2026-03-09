@@ -1,0 +1,35 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/11.x/core/assets/schemas/v1/sdc-component.schema.json
+machineName: gallery-section
+name: Gallery Section
+description: A tabbed gallery section for showing different spaces and dishes.
+status: experimental
+group: Sabor Hogareno Components
+props:
+  type: object
+  properties:
+    title:
+      type: string
+      title: Title
+      default: "Nuestra Galería"
+    description:
+      type: string
+      title: Description
+      default: "Descubre los espacios, platos y experiencias que hacen de La Dorada un lugar único"
+    buttonText:
+      type: string
+      title: Button Text
+      default: "Ver más espacios"
+    buttonUrl:
+      type: string
+      title: Button URL
+      default: "/espacios"
+slots:
+  tabContent1:
+    title: Tab 1 Content (Espacios)
+    description: Drop Image Cards here for the first tab.
+  tabContent2:
+    title: Tab 2 Content (Ambiente)
+    description: Drop Image Cards here for the second tab.
+  tabContent3:
+    title: Tab 3 Content (Platos)
+    description: Drop Image Cards here for the third tab.

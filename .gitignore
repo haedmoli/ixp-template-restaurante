@@ -30,3 +30,19 @@ Thumbs.db
 .agents/
 _agents/
 _agent/
+
+# Local developments and node
+ladorada/node_modules/
+ladorada/tailwindcss.exe
+ladorada/css/dist_test.css
+*.js
+*.php
+!ladorada/components/**/*.php
+!web/**/*.php
+!index.php
+!web/index.php
+!autoload.php
+!web/autoload.php
+!update.php
+!web/update.php
+

@@ -1,0 +1,37 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/11.x/core/assets/schemas/v1/sdc-component.schema.json
+machineName: testimonials
+name: Testimonials Section
+description: A section for displaying customer reviews.
+status: experimental
+group: Sabor Hogareno Components
+props:
+  type: object
+  properties:
+    subtitle:
+      type: string
+      title: Subtitle
+      default: "Experiencias reales"
+    title:
+      type: string
+      title: Title
+      default: "Lo que dicen nuestros clientes"
+    ratingText:
+      type: string
+      title: Overall Rating Text
+      default: "4.9 de 5 estrellas"
+    ratingSubtext:
+      type: string
+      title: Overall Rating Subtext
+      default: "Basado en más de 500 reseñas verificadas"
+    buttonText:
+      type: string
+      title: Button Text
+      default: "Conoce más experiencias"
+    buttonUrl:
+      type: string
+      title: Button URL
+      default: "/resenas"
+slots:
+  reviews:
+    title: Reviews
+    description: Drop multiple Review Cards here.

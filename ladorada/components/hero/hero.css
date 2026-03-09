@@ -1,0 +1,4 @@
+/* Required specific CSS overrides for the hero component if Tailwind is not enough */
+.hero-section {
+    /* Using absolute positioning inside relative container */
+}

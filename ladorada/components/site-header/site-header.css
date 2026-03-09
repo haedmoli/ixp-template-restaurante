@@ -8,8 +8,9 @@
 }
 
 .site-header {
-  position: fixed !important;
-  top: 0 !important;
+  position: fixed;
+  /* Removed !important */
+  top: 0;
   /* Force it to the absolute top of the viewport */
   left: 0;
   width: 100%;
@@ -24,6 +25,13 @@
   align-items: center;
   transition: background var(--transition, 0.3s ease), box-shadow var(--transition, 0.3s ease);
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* ── FIX FOR CANVAS BUILDER ──────────────────────────────── */
+/* When inside Canvas, make header relative so it scrolls naturally with blocks and doesn't overlap UI */
+.canvas-layout-section:has(.site-header) .site-header,
+.dialog-off-canvas-main-canvas:has(.site-header) .site-header {
+  position: relative !important;
 }
 
 .site-header.scrolled {

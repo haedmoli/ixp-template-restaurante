@@ -4,15 +4,15 @@
     <div class="footer-grid">
 
       {# Variables con defaults seguros para Canvas #}
-      {% set _brand_name = brand_name is empty ? 'La Dorada' : brand_name %}
-      {% set _tagline = tagline is empty ? 'Una experiencia culinaria que combina tradición e innovación desde 1985.' : tagline %}
-      {% set _address = address is empty ? 'Calle Gran Vía 45, Madrid' : address %}
-      {% set _phone = phone is empty ? '+34 912 345 678' : phone %}
-      {% set _hours_weekday = hours_weekday is empty ? 'Lun - Vie: 13:00 - 16:00, 20:00 - 23:30' : hours_weekday %}
-      {% set _hours_weekend = hours_weekend is empty ? 'Sáb - Dom: 13:00 - 00:00' : hours_weekend %}
-      {% set _newsletter_title = newsletter_title is empty ? 'Newsletter' : newsletter_title %}
-      {% set _newsletter_desc = newsletter_desc is empty ? 'Recibe noticias y ofertas exclusivas.' : newsletter_desc %}
-      {% set _copyright_text = copyright_text is empty ? '© 2025 La Dorada. Todos los derechos reservados.' : copyright_text %}
+      {% set _brand_name = brand_name is empty ? 'La Dorada'|t : brand_name %}
+      {% set _tagline = tagline is empty ? 'Una experiencia culinaria que combina tradición e innovación desde 1985.'|t : tagline %}
+      {% set _address = address is empty ? 'Calle Gran Vía 45, Madrid'|t : address %}
+      {% set _phone = phone is empty ? '+34 912 345 678'|t : phone %}
+      {% set _hours_weekday = hours_weekday is empty ? 'Lun - Vie: 13:00 - 16:00, 20:00 - 23:30'|t : hours_weekday %}
+      {% set _hours_weekend = hours_weekend is empty ? 'Sáb - Dom: 13:00 - 00:00'|t : hours_weekend %}
+      {% set _newsletter_title = newsletter_title is empty ? 'Newsletter'|t : newsletter_title %}
+      {% set _newsletter_desc = newsletter_desc is empty ? 'Recibe noticias y ofertas exclusivas.'|t : newsletter_desc %}
+      {% set _copyright_text = copyright_text is empty ? '© 2025 La Dorada. Todos los derechos reservados.'|t : copyright_text %}
 
       {# Columna 1: Marca #}
       <div class="footer-col footer-brand">
@@ -22,7 +22,7 @@
 
       {# Columna 2: Contacto #}
       <div class="footer-col">
-        <h4 class="footer-heading">Contacto</h4>
+        <h4 class="footer-heading">{{ 'Contacto'|t }}</h4>
         <ul class="footer-list">
           <li>
             <span class="footer-icon">📍</span>
@@ -37,7 +37,7 @@
 
       {# Columna 3: Horario #}
       <div class="footer-col">
-        <h4 class="footer-heading">Horario</h4>
+        <h4 class="footer-heading">{{ 'Horario'|t }}</h4>
         <ul class="footer-list">
           <li>
             <span class="footer-icon">🕐</span>

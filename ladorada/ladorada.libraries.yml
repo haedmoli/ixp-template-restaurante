@@ -2,7 +2,7 @@ global-styling:
   version: VERSION
   css:
     theme:
-      css/style.css: {}
+      css/dist.css: {}
 
 global-scripts:
   version: VERSION

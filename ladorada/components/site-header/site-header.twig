@@ -4,7 +4,7 @@
     
     <div class="header-brand">
       <a href="/" class="logo-link">
-        <span class="logo-text">{{ brand_name|default('La Dorada') }}</span>
+        <span class="logo-text">{{ brand_name|default('La Dorada'|t) }}</span>
       </a>
     </div>
 
@@ -19,31 +19,31 @@
     <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
       <ul class="nav-menu">
         <li class="nav-item">
-          <a href="{{ nav_link_1_url|default('/') }}" class="nav-link">{{ nav_link_1_title|default('Inicio') }}</a>
+          <a href="{{ nav_link_1_url|default('/') }}" class="nav-link">{{ nav_link_1_title|default('Inicio'|t) }}</a>
         </li>
         <li class="nav-item">
-          <a href="{{ nav_link_2_url|default('#historia') }}" class="nav-link">{{ nav_link_2_title|default('Historia') }}</a>
+          <a href="{{ nav_link_2_url|default('#historia') }}" class="nav-link">{{ nav_link_2_title|default('Historia'|t) }}</a>
         </li>
         <li class="nav-item">
-          <a href="{{ nav_link_3_url|default('#espacios') }}" class="nav-link">{{ nav_link_3_title|default('Espacios') }}</a>
+          <a href="{{ nav_link_3_url|default('#espacios') }}" class="nav-link">{{ nav_link_3_title|default('Espacios'|t) }}</a>
         </li>
         <li class="nav-item">
-          <a href="{{ nav_link_4_url|default('#ambientes') }}" class="nav-link">{{ nav_link_4_title|default('Ambientes') }}</a>
+          <a href="{{ nav_link_4_url|default('#ambientes') }}" class="nav-link">{{ nav_link_4_title|default('Ambientes'|t) }}</a>
         </li>
         <li class="nav-item">
-          <a href="{{ nav_link_5_url|default('#platos') }}" class="nav-link">{{ nav_link_5_title|default('Platos') }}</a>
+          <a href="{{ nav_link_5_url|default('#platos') }}" class="nav-link">{{ nav_link_5_title|default('Platos'|t) }}</a>
         </li>
         <li class="nav-item">
-          <a href="{{ nav_link_6_url|default('#opiniones') }}" class="nav-link">{{ nav_link_6_title|default('Opiniones') }}</a>
+          <a href="{{ nav_link_6_url|default('#opiniones') }}" class="nav-link">{{ nav_link_6_title|default('Opiniones'|t) }}</a>
         </li>
         <li class="nav-item">
-          <a href="{{ nav_link_7_url|default('#contacto') }}" class="nav-link">{{ nav_link_7_title|default('Contacto') }}</a>
+          <a href="{{ nav_link_7_url|default('#contacto') }}" class="nav-link">{{ nav_link_7_title|default('Contacto'|t) }}</a>
         </li>
       </ul>
     </nav>
 
     <div class="header-cta">
-      <a href="{{ cta_url|default('#reservar') }}" class="btn btn-reservar">{{ cta_text|default('Reservar') }}</a>
+      <a href="{{ cta_url|default('#reservar') }}" class="btn btn-reservar">{{ cta_text|default('Reservar'|t) }}</a>
     </div>
 
   </div>

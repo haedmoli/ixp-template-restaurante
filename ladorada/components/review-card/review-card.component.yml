@@ -1,0 +1,29 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/11.x/core/assets/schemas/v1/sdc-component.schema.json
+machineName: review-card
+name: Review Card
+description: A card displaying a customer testimonial.
+status: experimental
+group: Sabor Hogareno Components
+props:
+  type: object
+  properties:
+    authorName:
+      type: string
+      title: Author Name
+      default: "Nombre Apellido"
+    authorRole:
+      type: string
+      title: Author Role
+      default: "Cliente habitual"
+    content:
+      type: string
+      title: Review Text
+      default: "La comida es excelente y el servicio inmejorable."
+    rating:
+      type: number
+      title: Rating (1-5)
+      default: 5
+    initial:
+      type: string
+      title: Author Initial
+      default: "A"

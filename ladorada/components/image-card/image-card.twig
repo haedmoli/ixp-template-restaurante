@@ -1,0 +1,19 @@
+<div class="relative {{ aspectRatio|default('aspect-square') }} overflow-hidden rounded-2xl cursor-pointer group shadow-lg">
+  <div class="absolute inset-0 w-full h-full [&_img]:w-full [&_img]:h-full [&_img]:object-cover group-hover:[&_img]:scale-110 [&_img]:transition-transform [&_img]:duration-700 [&_img]:ease-out">
+    {% block image %}
+      <img src="{{ imagePath|default('/themes/custom/ladorada/images/demo/gallery1.png') }}" alt="{{ title }}" />
+    {% endblock %}
+  </div>
+  
+  {# Subtle Overlay at bottom #}
+  <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity"></div>
+  
+  <div class="absolute bottom-0 left-0 p-6 md:p-8 pointer-events-none z-10 space-y-1">
+    <h3 class="font-serif text-xl md:text-2xl text-white font-medium drop-shadow-md">
+      {{ title|default('Espacio Exclusivo'|t) }}
+    </h3>
+    <p class="text-white/80 text-xs md:text-sm tracking-wide lowercase italic font-light drop-shadow-sm">
+      {{ tagline|default('Donde el sabor cobra vida'|t) }}
+    </p>
+  </div>
+</div>

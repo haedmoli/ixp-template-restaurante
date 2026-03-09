@@ -1,0 +1,29 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/11.x/core/assets/schemas/v1/sdc-component.schema.json
+machineName: category-nav
+name: Category Navigation
+description: A standalone menu of category links (Entradas, Pastas, etc.)
+status: experimental
+group: Sabor Hogareno Components
+props:
+  type: object
+  properties:
+    link1Text:
+      type: string
+      title: Category Link 1 Text
+      default: "Entradas"
+    link2Text:
+      type: string
+      title: Category Link 2 Text
+      default: "Pastas"
+    link3Text:
+      type: string
+      title: Category Link 3 Text
+      default: "Carnes"
+    link4Text:
+      type: string
+      title: Category Link 4 Text
+      default: "Pescados"
+    link5Text:
+      type: string
+      title: Category Link 5 Text
+      default: "Especialidades"

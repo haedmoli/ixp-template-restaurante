@@ -4,7 +4,7 @@ $query = $connection->select('watchdog', 'w')
     ->fields('w', ['message', 'variables', 'timestamp'])
     ->condition('type', 'php')
     ->orderBy('timestamp', 'DESC')
-    ->range(0, 3);
+    ->range(0, 10);
 $result = $query->execute();
 foreach ($result as $row) {
     $vars = unserialize($row->variables);

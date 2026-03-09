@@ -1,0 +1,29 @@
+$schema: https://git.drupalcode.org/project/drupal/-/raw/11.x/core/assets/schemas/v1/sdc-component.schema.json
+machineName: dish-card
+name: Dish Card
+description: A card displaying a single dish with its image, title, price, and description.
+status: experimental
+group: Sabor Hogareno Components
+props:
+  type: object
+  properties:
+    title:
+      type: string
+      title: Title
+      default: "Nombre del Plato"
+    price:
+      type: string
+      title: Price
+      default: "0.00€"
+    description:
+      type: string
+      title: Description
+      default: "Breve descripción de los ingredientes y preparación del plato."
+    tag:
+      type: string
+      title: Tag (Optional)
+      description: E.g., "Especialidad", "Nuevo", "Picante"
+slots:
+  image:
+    title: Image
+    description: Drop the dish image here.
