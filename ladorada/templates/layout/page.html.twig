@@ -1,0 +1,30 @@
+{#
+/**
+ * @file
+ * page.html.twig - Header and footer are managed by Canvas.
+ */
+#}
+
+<div class="layout-container-wrapper">
+  {% if page.header %}
+    <header role="banner">
+      {{ page.header }}
+    </header>
+  {% endif %}
+
+  <main role="main" id="main-content" class="main-content">
+    <a id="main-content" tabindex="-1"></a>
+    <div class="layout-content">
+      {{ page.highlighted }}
+      {{ page.content }}
+    </div>
+  </main>
+
+  {% if page.site_footer %}
+    <div class="layout-footer-wrapper">
+      {{ page.site_footer }}
+    </div>
+  {% endif %}
+</div>
+
+

@@ -1,0 +1,46 @@
+name: 'Site Footer'
+description: 'La Dorada site footer with 4 columns. All fields are editable in Canvas.'
+status: experimental
+props:
+  type: object
+  properties:
+    brand_name:
+      type: string
+      title: 'Marca - Nombre'
+      default: 'La Dorada'
+    tagline:
+      type: string
+      title: 'Tagline / Descripción'
+      default: 'Una experiencia culinaria que combina tradición e innovación desde 1985.'
+    address:
+      type: string
+      title: 'Dirección'
+      default: 'Calle Gran Vía 45, Madrid'
+    phone:
+      type: string
+      title: 'Teléfono'
+      default: '+34 912 345 678'
+    hours_weekday:
+      type: string
+      title: 'Horario Semana'
+      default: 'Lun - Vie: 13:00 - 16:00, 20:00 - 23:30'
+    hours_weekend:
+      type: string
+      title: 'Horario Fin de Semana'
+      default: 'Sáb - Dom: 13:00 - 00:00'
+    newsletter_title:
+      type: string
+      title: 'Newsletter - Título'
+      default: 'Newsletter'
+    newsletter_desc:
+      type: string
+      title: 'Newsletter - Descripción'
+      default: 'Recibe noticias y ofertas exclusivas.'
+    copyright_text:
+      type: string
+      title: 'Copyright'
+      default: '© 2025 La Dorada. Todos los derechos reservados.'
+slots:
+  newsletter:
+    title: 'Newsletter Form'
+    description: 'Place the Simplenews subscription block here.'

@@ -1,0 +1,16 @@
+./composer.json has been updated
+Running composer update drupal/experience_builder --with-all-dependencies
+Loading composer repositories with package information
+Updating dependencies
+Your requirements could not be resolved to an installable set of packages.
+
+  Problem 1
+    - drupal/byte_theme is locked to version 1.0.1 and an update of this package was not requested.
+    - Root composer.json requires drupal/experience_builder * -> satisfiable by drupal/experience_builder[dev-0.x, dev-1.x, 0.1.0-alpha1, ..., 0.x-dev, 1.x-dev (alias of dev-1.x)].
+    - drupal/byte_theme 1.0.1 conflicts with drupal/experience_builder 1.x-dev.
+    - drupal/byte_theme 1.0.1 conflicts with drupal/experience_builder dev-1.x.
+    - drupal/experience_builder[dev-0.x, 0.1.0-alpha1, ..., 0.x-dev] require justinrainbow/json-schema ^5.2 -> found justinrainbow/json-schema[5.2.0, ..., 5.x-dev] but these were not loaded, likely because it conflicts with another require.
+
+You can also try re-running composer require with an explicit version constraint, e.g. "composer require drupal/experience_builder:*" to figure out if any version is installable, or "composer require drupal/experience_builder:^2.1" if you know which you need.
+
+Installation failed, reverting ./composer.json and ./composer.lock to their original content.

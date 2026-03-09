@@ -1,0 +1,157 @@
+/* Strip Canvas section padding that creates black space above the header */
+.canvas-layout-section:has(> .site-header),
+.canvas-layout-section:has(.site-header),
+.region-header,
+:has(> .site-header) {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+.site-header {
+  position: fixed !important;
+  top: 0 !important;
+  /* Force it to the absolute top of the viewport */
+  left: 0;
+  width: 100%;
+  height: var(--header-height, 80px);
+  background: var(--color-black, #0a0501);
+  /* Solid dark background */
+  z-index: 9999;
+  /* Higher z-index just in case */
+  display: flex !important;
+  flex-direction: row !important;
+  /* Force horizontal */
+  align-items: center;
+  transition: background var(--transition, 0.3s ease), box-shadow var(--transition, 0.3s ease);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.site-header.scrolled {
+  background: rgba(10, 5, 1, 0.98);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.6);
+  border-bottom: 1px solid rgba(201, 136, 42, 0.3);
+}
+
+.header-inner {
+  display: flex !important;
+  flex-direction: row !important;
+  /* Force horizontal */
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* ── Logo ────────────────────────────────────────────────── */
+.header-brand .logo-link {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.logo-text {
+  font-family: var(--font-display, 'Playfair Display', serif);
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: var(--color-white, #faf8f5);
+  letter-spacing: -0.02em;
+  transition: color var(--transition, 0.3s ease);
+}
+
+.logo-link:hover .logo-text {
+  color: var(--color-gold, #c9882a);
+}
+
+/* ── Navegación Principal ────────────────────────────────── */
+.primary-nav {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  justify-content: center;
+  /* Center the nav menu */
+}
+
+.nav-menu,
+.primary-nav ul.menu {
+  display: flex !important;
+  flex-direction: row !important;
+  /* Force horizontal */
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link,
+.primary-nav ul.menu li a {
+  display: inline-block;
+  padding: 0.5rem 0.8rem;
+  font-family: var(--font-body, 'Inter', sans-serif);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-white, #faf8f5);
+  /* Use white for better contrast as per reference */
+  letter-spacing: 0.03em;
+  transition: color var(--transition, 0.3s ease);
+  text-decoration: none;
+}
+
+.nav-link:hover,
+.nav-link.active,
+.primary-nav ul.menu li a:hover,
+.primary-nav ul.menu li a.is-active {
+  color: var(--color-gold, #c9882a);
+}
+
+/* ── CTA Reservar ────────────────────────────────────────── */
+.header-cta {
+  display: flex;
+  align-items: center;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1.8rem;
+  font-family: var(--font-body, 'Inter', sans-serif);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 100px;
+  transition: all var(--transition, 0.3s ease);
+  cursor: pointer;
+}
+
+.btn-reservar {
+  background-color: var(--color-gold, #c9882a);
+  color: var(--color-white, #faf8f5);
+  border: none;
+}
+
+.btn-reservar:hover {
+  background-color: var(--color-gold-hover, #da9535);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(201, 136, 42, 0.4);
+}
+
+/* ── Botón Menú Móvil (Hamburger) ────────────────────────── */
+.mobile-nav-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+@media (max-width: 992px) {
+  .mobile-nav-toggle {
+    display: block;
+  }
+
+  .primary-nav,
+  .header-cta {
+    display: none;
+  }
+}

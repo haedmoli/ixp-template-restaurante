@@ -1,0 +1,23 @@
+name: 'La Dorada'
+type: theme
+description: 'Tema personalizado para Restaurante La Dorada, construido con SDC y compatible con Drupal Canvas.'
+core_version_requirement: ^10 || ^11
+base theme: olivero
+
+libraries:
+  - ladorada/global-styling
+  - ladorada/global-scripts
+
+regions:
+  header: 'Header'
+  primary_menu: 'Primary menu'
+  secondary_menu: 'Secondary menu'
+  hero: 'Hero'
+  highlighted: 'Highlighted'
+  help: 'Help'
+  content: 'Content'
+  sidebar_first: 'Sidebar first'
+  sidebar_second: 'Sidebar second'
+  footer_top: 'Footer Top'
+  footer_bottom: 'Footer Bottom'
+  site_footer: 'Site Footer (Canvas)'

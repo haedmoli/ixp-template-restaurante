@@ -1,0 +1,105 @@
+/* ============================================================
+   La Dorada - Variables Globales & Reset
+   ============================================================ */
+:root {
+    /* Brand Colors */
+    --color-gold: #c9882a;
+    --color-gold-hover: #da9535;
+    --color-brown-dark: #1f1208;
+    --color-brown: #3e2723;
+    --color-black: #0a0501;
+    --color-white: #faf8f5;
+    --color-text-muted: #b8a898;
+
+    /* Typography */
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Layout */
+    --header-height: 80px;
+    --transition: 0.3s ease;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* 
+   SUPER AGGRESSIVE STICKY FOOTER & RESET
+   Ensures all Drupal/Canvas wrappers expand to push the footer down.
+*/
+html,
+body {
+    height: 100% !important;
+    min-height: 100vh !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-white);
+    background-color: var(--color-black);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+/* Force ALL intermediate containers to be flex-grow containers, EXCEPT header/footer inners */
+.dialog-off-canvas-main-canvas,
+.layout-container-wrapper,
+main,
+.main-content,
+.layout-content,
+.region,
+.region-content,
+.canvas-layout-section,
+.canvas-page-wrapper {
+    display: flex !important;
+    flex-direction: column !important;
+    flex: 1 0 auto !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Specific reset for .layout-container to allow it to be a row if needed (like in header) */
+.layout-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: block;
+    /* Default to block, specific components will flex it */
+}
+
+/* Reset Drupal system margins that create gaps */
+body.toolbar-fixed {
+    padding-top: 0 !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+a {
+    color: var(--color-gold);
+    text-decoration: none;
+    transition: color var(--transition);
+}
+
+a:hover {
+    color: var(--color-gold-hover);
+}

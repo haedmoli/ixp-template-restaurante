@@ -1,0 +1,50 @@
+{{ attach_library('ladorada/components/site-header') }}
+<header id="site-header" class="site-header" role="banner">
+  <div class="layout-container header-inner">
+    
+    <div class="header-brand">
+      <a href="/" class="logo-link">
+        <span class="logo-text">{{ brand_name|default('La Dorada') }}</span>
+      </a>
+    </div>
+
+    <button class="mobile-nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span class="toggle-icon">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </span>
+    </button>
+
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <ul class="nav-menu">
+        <li class="nav-item">
+          <a href="{{ nav_link_1_url|default('/') }}" class="nav-link">{{ nav_link_1_title|default('Inicio') }}</a>
+        </li>
+        <li class="nav-item">
+          <a href="{{ nav_link_2_url|default('#historia') }}" class="nav-link">{{ nav_link_2_title|default('Historia') }}</a>
+        </li>
+        <li class="nav-item">
+          <a href="{{ nav_link_3_url|default('#espacios') }}" class="nav-link">{{ nav_link_3_title|default('Espacios') }}</a>
+        </li>
+        <li class="nav-item">
+          <a href="{{ nav_link_4_url|default('#ambientes') }}" class="nav-link">{{ nav_link_4_title|default('Ambientes') }}</a>
+        </li>
+        <li class="nav-item">
+          <a href="{{ nav_link_5_url|default('#platos') }}" class="nav-link">{{ nav_link_5_title|default('Platos') }}</a>
+        </li>
+        <li class="nav-item">
+          <a href="{{ nav_link_6_url|default('#opiniones') }}" class="nav-link">{{ nav_link_6_title|default('Opiniones') }}</a>
+        </li>
+        <li class="nav-item">
+          <a href="{{ nav_link_7_url|default('#contacto') }}" class="nav-link">{{ nav_link_7_title|default('Contacto') }}</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="header-cta">
+      <a href="{{ cta_url|default('#reservar') }}" class="btn btn-reservar">{{ cta_text|default('Reservar') }}</a>
+    </div>
+
+  </div>
+</header>

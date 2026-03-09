@@ -1,0 +1,20 @@
+Error at 2026-03-06 16:50:07:
+Error: Call to a member function getEntityTypeId() on null in Drupal\Core\Entity\EntityForm->getBaseFormId() (line 70 of /var/www/html/web/core/lib/Drupal/Core/Entity/EntityForm.php) #0 /var/www/html/web/core/lib/Drupal/Core/Form/FormBuilder.php(232): Drupal\Core\Entity\EntityForm->getBaseFormId()
+#1 /var/www/html/web/core/lib/Drupal/Core/Form/FormBuilder.php(251): Drupal\Core\Form\FormBuilder->getFormId(Object(Drupal\simplenews\Form\SubscriptionsBlockForm), Object(Drupal\Core\Form\FormState))
+#2 /var/www/html/web/modules/contrib/autosave_form/src/Form/AutosaveFormBuilder.php(97): Drupal\Core\Form\FormBuilder->buildForm('Drupal\\simplene...', Object(Drupal\Core\Form\FormState))
+#3 /var/www/html/web/core/lib/Drupal/Core/Form/FormBuilder.php(243): Drupal\autosave_form\Form\AutosaveFormBuilde
+
+Error at 2026-03-06 16:35:50:
+Warning: file_get_contents(themes/custom/ladorada/js/main.js): Failed to open stream: No such file or directory in Drupal\Core\Asset\JsOptimizer->optimize() (line 41 of /var/www/html/web/core/lib/Drupal/Core/Asset/JsOptimizer.php) #0 /var/www/html/web/core/includes/bootstrap.inc(104): _drupal_error_handler_real(2, 'file_get_conten...', '/var/www/html/w...', 41)
+#1 [internal function]: _drupal_error_handler(2, 'file_get_conten...', '/var/www/html/w...', 41)
+#2 /var/www/html/web/core/lib/Drupal/Core/Asset/JsOptimizer.php(41): file_get_contents('themes/custom/l...')
+#3 /var/www/html/web/core/lib/Drupal/Core/Asset/JsCollectionOptimizerLazy.php(170): Drupal\Core\Asset\JsOptimizer->optimize(Array)
+#4 /var/www/html/web/core/modules/system/src/Controller/AssetControllerBase.php(199): Drupal\Core\A
+
+Error at 2026-03-06 16:27:59:
+Warning: file_get_contents(themes/custom/ladorada/js/main.js): Failed to open stream: No such file or directory in Drupal\Core\Asset\JsOptimizer->optimize() (line 41 of /var/www/html/web/core/lib/Drupal/Core/Asset/JsOptimizer.php) #0 /var/www/html/web/core/includes/bootstrap.inc(104): _drupal_error_handler_real(2, 'file_get_conten...', '/var/www/html/w...', 41)
+#1 [internal function]: _drupal_error_handler(2, 'file_get_conten...', '/var/www/html/w...', 41)
+#2 /var/www/html/web/core/lib/Drupal/Core/Asset/JsOptimizer.php(41): file_get_contents('themes/custom/l...')
+#3 /var/www/html/web/core/lib/Drupal/Core/Asset/JsCollectionOptimizerLazy.php(170): Drupal\Core\Asset\JsOptimizer->optimize(Array)
+#4 /var/www/html/web/core/modules/system/src/Controller/AssetControllerBase.php(199): Drupal\Core\A
+

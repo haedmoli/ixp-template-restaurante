@@ -1,0 +1,13 @@
+<?php
+
+/**
+ * @file
+ * Functions to support theming in the La Dorada theme.
+ */
+
+/**
+ * Implements hook_preprocess().
+ */
+function ladorada_preprocess(&$variables, $hook) {
+  // Global preprocess hook.
+}

@@ -1,0 +1,74 @@
+name: 'Site Header'
+description: 'La Dorada custom site header with logo and navigation. All fields are editable via the Canvas panel.'
+status: experimental
+props:
+  type: object
+  properties:
+    brand_name:
+      type: string
+      title: 'Brand Name'
+      default: 'La Dorada'
+    nav_link_1_title:
+      type: string
+      title: 'Enlace 1 - Título'
+      default: 'Inicio'
+    nav_link_1_url:
+      type: string
+      title: 'Enlace 1 - URL'
+      default: '/'
+    nav_link_2_title:
+      type: string
+      title: 'Enlace 2 - Título'
+      default: 'Historia'
+    nav_link_2_url:
+      type: string
+      title: 'Enlace 2 - URL'
+      default: '#historia'
+    nav_link_3_title:
+      type: string
+      title: 'Enlace 3 - Título'
+      default: 'Espacios'
+    nav_link_3_url:
+      type: string
+      title: 'Enlace 3 - URL'
+      default: '#espacios'
+    nav_link_4_title:
+      type: string
+      title: 'Enlace 4 - Título'
+      default: 'Ambientes'
+    nav_link_4_url:
+      type: string
+      title: 'Enlace 4 - URL'
+      default: '#ambientes'
+    nav_link_5_title:
+      type: string
+      title: 'Enlace 5 - Título'
+      default: 'Platos'
+    nav_link_5_url:
+      type: string
+      title: 'Enlace 5 - URL'
+      default: '#platos'
+    nav_link_6_title:
+      type: string
+      title: 'Enlace 6 - Título'
+      default: 'Opiniones'
+    nav_link_6_url:
+      type: string
+      title: 'Enlace 6 - URL'
+      default: '#opiniones'
+    nav_link_7_title:
+      type: string
+      title: 'Enlace 7 - Título'
+      default: 'Contacto'
+    nav_link_7_url:
+      type: string
+      title: 'Enlace 7 - URL'
+      default: '#contacto'
+    cta_text:
+      type: string
+      title: 'Botón CTA - Texto'
+      default: 'Reservar'
+    cta_url:
+      type: string
+      title: 'Botón CTA - URL'
+      default: '#reservar'
